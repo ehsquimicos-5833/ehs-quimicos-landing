@@ -1,3 +1,7 @@
 {
-  "cleanUrls": true
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/solicite-sua-proposta", "destination": "/#contato", "permanent": true },
+    { "source": "/teste-gratuito", "destination": "/#contato", "permanent": true }
+  ]
 }
