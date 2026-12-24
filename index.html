@@ -14,7 +14,6 @@ button:focus-visible,a:focus-visible{outline:3px solid #8fd6f9;outline-offset:3p
 @keyframes zoom{from{transform:scale(1)}to{transform:scale(1.06)}}
 @keyframes inA{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @keyframes inB{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-@keyframes scan{from{transform:translateY(0)}to{transform:translateY(300px)}}
 .sec{padding:112px 40px}
 .mt{border-collapse:separate;border-spacing:0;overflow:clip}
 .mt th,.mt td{text-align:left;padding:15px 20px;border-bottom:1px solid #eceff1;font-size:14px;vertical-align:middle}
@@ -24,10 +23,9 @@ details[open] .plus{transform:rotate(45deg)}
 summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #0399e5;outline-offset:2px}
 .foot a{color:#d3e4ee}
 @media (max-width:860px){.sec{padding:72px 20px}.mbtn{display:flex!important}.shot{height:440px!important;object-fit:cover;object-position:36.8% 0}.tabs{flex-direction:row!important;overflow-x:auto;padding-bottom:6px}.tabs button{white-space:nowrap;width:auto!important}.tabs .d{display:none!important}}
-.scene{animation:zoom 14s ease-in-out infinite alternate;transform-origin:75% 40%}
-.scan{animation:scan 3.4s ease-in-out infinite alternate}
-@media (max-width:860px){.nav{display:none!important}.pad{padding-left:20px!important;padding-right:20px!important}.sub{display:none!important}.scrim{background:rgba(3,28,43,.72)!important}.lab{font-size:11px!important}.chip{font-size:12px!important;flex-wrap:nowrap!important;white-space:nowrap}.rail{gap:8px!important}}
-@media (prefers-reduced-motion:reduce){.scene,.scan,.card{animation:none!important}}
+.scene{display:block;width:100%;height:100%;object-fit:cover;animation:zoom 14s ease-in-out infinite alternate;transform-origin:75% 40%}
+@media (max-width:860px){.nav{display:none!important}.pad{padding-left:20px!important;padding-right:20px!important}.sub{display:none!important}.scrim{background:rgba(3,28,43,.56)!important}.scene{height:76%;-webkit-mask-image:linear-gradient(#000 62%,transparent);mask-image:linear-gradient(#000 62%,transparent)}.lab{font-size:11px!important}.chip{font-size:12px!important;flex-wrap:nowrap!important;white-space:nowrap}.rail{gap:8px!important}}
+@media (prefers-reduced-motion:reduce){.scene,.card{animation:none!important}}
 </style>
 </head>
 <body>
@@ -35,124 +33,12 @@ summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vi
 <div style="font-family: Inter, system-ui, sans-serif; color: #191919; background: #ffffff">
 <div id="inicio" style="position: relative; min-height: min(100vh, 800px); box-sizing: border-box; overflow: hidden; font-family: Inter, system-ui, sans-serif; color: #ffffff; background: #031c2b; display: flex; flex-direction: column">
 
-  <svg width="0" height="0" style="position: absolute" aria-hidden="true">
-    <defs>
-      <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#025a88"></stop><stop offset=".28" stop-color="#1ba9ee"></stop><stop offset=".55" stop-color="#0379b6"></stop><stop offset="1" stop-color="#02405f"></stop></linearGradient>
-      <linearGradient id="wall" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#053a57"></stop><stop offset="1" stop-color="#032537"></stop></linearGradient>
-      <linearGradient id="day" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#8fd6f9"></stop><stop offset="1" stop-color="#e7f6fe"></stop></linearGradient>
-      <linearGradient id="dusk" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#04324c"></stop><stop offset=".6" stop-color="#0379b6"></stop><stop offset="1" stop-color="#8fd6f9"></stop></linearGradient>
-      <symbol id="ghs" viewBox="0 0 60 60"><path d="M30 3 57 30 30 57 3 30Z" fill="#ffffff" stroke="#c43c3c" stroke-width="5"></path><path d="M31 14c2 7 10 10 10 19a11 11 0 0 1-22 0c0-5 3-7 4-11 2 2 3 4 3 6 4-4 5-8 5-14Z" fill="#191919"></path><path d="M20 47h20" stroke="#191919" stroke-width="3"></path></symbol>
-      <symbol id="drum" viewBox="0 0 100 140"><path d="M4 14v112c0 7 20 12 46 12s46-5 46-12V14Z" fill="url(#metal)"></path><ellipse cx="50" cy="14" rx="46" ry="11" fill="#5cc6f6"></ellipse><ellipse cx="50" cy="14" rx="38" ry="7.500" fill="#0379b6"></ellipse><circle cx="68" cy="14" r="4" fill="#e7f6fe"></circle><path d="M4 50c0 7 20 11 46 11s46-4 46-11M4 94c0 7 20 11 46 11s46-4 46-11" fill="none" stroke="#02405f" stroke-width="4"></path><use href="#ghs" x="29" y="58" width="42" height="42"></use></symbol>
-      <symbol id="jug" viewBox="0 0 100 120"><path d="M30 18h26v14l30 16v62a8 8 0 0 1-8 8H18a8 8 0 0 1-8-8V48l20-16Z" fill="#cfeafa"></path><path d="M60 46h16v24H60Z" fill="#053a57"></path><rect x="28" y="6" width="30" height="14" rx="3" fill="#f2c200"></rect><rect x="20" y="78" width="56" height="28" rx="3" fill="#ffffff"></rect><path d="M26 86h28M26 94h40" stroke="#0379b6" stroke-width="4"></path></symbol>
-    </defs>
-  </svg>
-
   <div aria-hidden="true" style="position: absolute; inset: 0">
-    <!-- 1 Entrada: doca -->
-    <div style="{{ s0 }}"><svg class="scene" viewBox="0 0 1280 800" preserveAspectRatio="xMaxYMid slice" width="100%" height="100%">
-      <rect width="1280" height="800" fill="url(#wall)"></rect>
-      <path d="M0 160h1280M0 300h1280M0 440h1280" stroke="#064668" stroke-width="3"></path>
-      <rect x="668" y="78" width="560" height="560" fill="#02151f"></rect>
-      <rect x="690" y="100" width="516" height="540" fill="url(#day)"></rect>
-      <rect x="730" y="128" width="436" height="512" fill="#ffffff"></rect>
-      <path d="M752 150h392v470H752Z" fill="#064668"></path>
-      <path d="M752 150l70 50v360l-70 60ZM1144 150l-70 50v360l70 60Z" fill="#04324c"></path>
-      <path d="M822 200h252v360H822Z" fill="#0a5a84"></path>
-      <path d="M752 150h392l-70 50H822Z" fill="#0b6b9c"></path>
-      <rect x="872" y="168" width="152" height="9" rx="4" fill="#ffffff"></rect>
-      <use href="#drum" x="828" y="214" width="112" height="157"></use><use href="#drum" x="946" y="214" width="112" height="157"></use>
-      <path d="M806 370h276v14H806Z" fill="#b98a4a"></path>
-      <use href="#drum" x="794" y="378" width="134" height="188"></use><use href="#drum" x="952" y="378" width="134" height="188"></use>
-      <rect x="668" y="60" width="560" height="44" fill="#0379b6"></rect>
-      <path d="M668 72h560M668 84h560" stroke="#025a88" stroke-width="3"></path>
-      <path d="M640 104h34v536h-34ZM1222 104h34v536h-34Z" fill="#f2c200"></path>
-      <path d="M640 150l34-34v36l-34 34ZM640 230l34-34v36l-34 34ZM640 310l34-34v36l-34 34ZM640 390l34-34v36l-34 34ZM640 470l34-34v36l-34 34ZM640 550l34-34v36l-34 34ZM1222 150l34-34v36l-34 34ZM1222 230l34-34v36l-34 34ZM1222 310l34-34v36l-34 34ZM1222 390l34-34v36l-34 34Z" fill="#191919"></path>
-      <rect y="630" width="1280" height="170" fill="#021824"></rect>
-      <path d="M690 630h516l90 170H590Z" fill="#8fd6f9" opacity=".16"></path>
-    </svg></div>
-    <!-- 2 FDS -->
-    <div style="{{ s1 }}"><svg class="scene" viewBox="0 0 1280 800" preserveAspectRatio="xMaxYMid slice" width="100%" height="100%">
-      <rect width="1280" height="800" fill="url(#wall)"></rect>
-      <circle cx="960" cy="300" r="330" fill="#0379b6" opacity=".35"></circle><circle cx="960" cy="300" r="240" fill="#0399e5" opacity=".35"></circle>
-      <g transform="rotate(5 950 330)"><rect x="830" y="104" width="300" height="430" rx="8" fill="#5cc6f6"></rect></g>
-      <rect x="800" y="96" width="300" height="430" rx="8" fill="#ffffff"></rect>
-      <rect x="800" y="96" width="300" height="58" rx="8" fill="#0379b6"></rect>
-      <text x="822" y="134" font-family="Inter, sans-serif" font-size="26" font-weight="800" fill="#ffffff">FDS</text>
-      <path d="M980 126h96" stroke="#8fd6f9" stroke-width="8" stroke-linecap="round"></path>
-      <use href="#ghs" x="822" y="176" width="70" height="70"></use>
-      <path d="M912 192h160M912 212h130M912 232h150" stroke="#9fb4c0" stroke-width="8" stroke-linecap="round"></path>
-      <path d="M826 278h90M826 356h110M826 434h80" stroke="#0379b6" stroke-width="10" stroke-linecap="round"></path>
-      <path d="M826 302h244M826 322h200M826 380h244M826 400h170M826 458h244M826 478h210" stroke="#cfd9df" stroke-width="8" stroke-linecap="round"></path>
-      <g class="scan"><rect x="780" y="168" width="340" height="46" fill="#0399e5" opacity=".22"></rect><rect x="776" y="212" width="348" height="5" rx="2" fill="#0399e5"></rect></g>
-      <path d="M1100 210h54M1100 300h54M1100 390h54" stroke="#8fd6f9" stroke-width="3" stroke-dasharray="6 6"></path>
-      <g fill="#e7f6fe"><circle cx="1180" cy="210" r="27"></circle><circle cx="1180" cy="300" r="27"></circle><circle cx="1180" cy="390" r="27"></circle></g>
-      <path d="m1168 210 9 9 16-18M1168 300l9 9 16-18M1168 390l9 9 16-18" fill="none" stroke="#0379b6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></path>
-      <rect y="600" width="1280" height="200" fill="#021824"></rect>
-      <use href="#drum" x="640" y="410" width="150" height="210"></use>
-    </svg></div>
-    <!-- 3 Estoque -->
-    <div style="{{ s2 }}"><svg class="scene" viewBox="0 0 1280 800" preserveAspectRatio="xMaxYMid slice" width="100%" height="100%">
-      <rect width="1280" height="800" fill="url(#wall)"></rect>
-      <path d="M760 0h340l130 640H620Z" fill="#8fd6f9" opacity=".1"></path>
-      <rect x="850" y="0" width="160" height="12" fill="#e7f6fe"></rect>
-      <use href="#drum" x="690" y="84" width="104" height="146"></use><use href="#drum" x="802" y="84" width="104" height="146"></use>
-      <use href="#jug" x="950" y="130" width="84" height="100"></use><use href="#jug" x="1038" y="130" width="84" height="100"></use><use href="#jug" x="1126" y="130" width="84" height="100"></use>
-      <use href="#jug" x="690" y="306" width="84" height="100"></use><use href="#jug" x="780" y="306" width="84" height="100"></use>
-      <use href="#drum" x="948" y="260" width="104" height="146"></use><use href="#drum" x="1058" y="260" width="104" height="146"></use><use href="#drum" x="1168" y="260" width="104" height="146"></use>
-      <use href="#drum" x="690" y="440" width="112" height="157"></use><use href="#drum" x="808" y="440" width="112" height="157"></use><use href="#drum" x="960" y="440" width="112" height="157"></use><use href="#drum" x="1080" y="440" width="112" height="157"></use>
-      <path d="M660 228h640v18H660ZM660 404h640v18H660Z" fill="#f2c200"></path>
-      <path d="M660 246h640v6H660ZM660 422h640v6H660Z" fill="#a88700"></path>
-      <path d="M660 50h18v560h-18ZM926 50h18v560h-18ZM1262 50h18v560h-18Z" fill="#0b6b9c"></path>
-      <path d="M660 590h640v28H660Z" fill="#d9a900"></path>
-      <path d="M676 598h590v12H676Z" fill="#191919" opacity=".55"></path>
-      <rect y="618" width="1280" height="182" fill="#021824"></rect>
-      <path d="M560 680h720" stroke="#f2c200" stroke-width="8"></path>
-    </svg></div>
-    <!-- 4 Exposição -->
-    <div style="{{ s3 }}"><svg class="scene" viewBox="0 0 1280 800" preserveAspectRatio="xMaxYMid slice" width="100%" height="100%">
-      <rect width="1280" height="800" fill="url(#wall)"></rect>
-      <path d="M1130 0v800M1168 0v800" stroke="#0b6b9c" stroke-width="22"></path><path d="M620 70h660" stroke="#0a5a84" stroke-width="26"></path>
-      <rect x="1106" y="150" width="86" height="26" rx="4" fill="#0379b6"></rect>
-      <g fill="none" stroke="#8fd6f9" stroke-width="16" stroke-linecap="round" opacity=".3"><path d="M690 620c-50-70 50-110 0-180s50-110 0-180 40-90 0-140"></path><path d="M760 620c-50-70 50-110 0-180s50-110 0-180"></path><path d="M1230 520c-50-70 50-110 0-180s50-110 0-170"></path></g>
-      <path d="M730 800c0-190 40-300 160-330h120c120 30 160 140 160 330Z" fill="#0379b6"></path>
-      <path d="M890 470h120l-20 70h-80Z" fill="#025a88"></path>
-      <path d="M950 540v260" stroke="#025a88" stroke-width="6"></path>
-      <path d="M806 520l40-26v306h-40ZM1054 494l40 26v280h-40Z" fill="#f2c200"></path>
-      <path d="M905 400h90v84c-20 24-70 24-90 0Z" fill="#a8714e"></path>
-      <path d="M868 240h164v110c0 66-40 100-82 100s-82-34-82-100Z" fill="#c68a63"></path>
-      <path d="M846 246c0-88 48-134 104-134s104 46 104 134Z" fill="#f2c200"></path>
-      <path d="M932 104h36v140h-36Z" fill="#ffd93b"></path>
-      <path d="M828 238h244c8 0 8 22 0 22H828c-8 0-8-22 0-22Z" fill="#d9a900"></path>
-      <rect x="872" y="274" width="156" height="56" rx="24" fill="#8fd6f9" stroke="#021824" stroke-width="8"></rect>
-      <path d="M892 314l28-30M914 316l30-32" stroke="#ffffff" stroke-width="6" stroke-linecap="round" opacity=".8"></path>
-      <path d="M866 340l40 20M1034 340l-40 20" stroke="#191919" stroke-width="9"></path>
-      <path d="M950 334c30 0 50 28 50 62s-24 58-50 58-50-24-50-58 20-62 50-62Z" fill="#3d4a52"></path>
-      <circle cx="950" cy="402" r="17" fill="#191919"></circle>
-      <circle cx="890" cy="406" r="35" fill="#e7f6fe" stroke="#191919" stroke-width="7"></circle><circle cx="1010" cy="406" r="35" fill="#e7f6fe" stroke="#191919" stroke-width="7"></circle>
-      <circle cx="890" cy="406" r="16" fill="#0399e5"></circle><circle cx="1010" cy="406" r="16" fill="#0399e5"></circle>
-    </svg></div>
-    <!-- 5 Destino -->
-    <div style="{{ s4 }}"><svg class="scene" viewBox="0 0 1280 800" preserveAspectRatio="xMaxYMid slice" width="100%" height="100%">
-      <rect width="1280" height="800" fill="url(#dusk)"></rect>
-      <circle cx="1090" cy="150" r="54" fill="#e7f6fe"></circle>
-      <path d="M0 400l180-90 170 70 220-130 210 120 190-80 310 110v120H0Z" fill="#025a88" opacity=".7"></path>
-      <path d="M0 440l260-60 300 50 340-60 380 60v80H0Z" fill="#04425f"></path>
-      <rect y="462" width="1280" height="338" fill="#021824"></rect>
-      <path d="M0 560h1280" stroke="#e7f6fe" stroke-width="7" stroke-dasharray="70 50" opacity=".5"></path>
-      <g>
-        <use href="#drum" x="666" y="226" width="106" height="148"></use><use href="#drum" x="800" y="226" width="106" height="148"></use><use href="#drum" x="934" y="226" width="106" height="148"></use>
-        <path d="M646 300h412v12H646ZM646 340h412v12H646Z" fill="#e7f6fe"></path>
-        <path d="M646 250h10v124h-10ZM848 250h10v124h-10ZM1048 230h12v144h-12Z" fill="#e7f6fe"></path>
-        <rect x="636" y="370" width="440" height="30" fill="#0b6b9c"></rect>
-        <path d="M1076 236h84c14 0 24 6 30 18l30 62c18 4 26 12 26 30v64h-170Z" fill="#ffffff"></path>
-        <path d="M1108 256h48c8 0 12 3 16 10l24 50h-88Z" fill="#053a57"></path>
-        <path d="M1096 330v66" stroke="#9fb4c0" stroke-width="3"></path><rect x="1106" y="336" width="24" height="6" fill="#025a88"></rect>
-        <rect x="1228" y="354" width="18" height="18" rx="4" fill="#f2c200"></rect>
-        <rect x="636" y="400" width="612" height="18" fill="#032537"></rect>
-        <g fill="#0b1115" stroke="#5c707c" stroke-width="7"><circle cx="720" cy="426" r="36"></circle><circle cx="806" cy="426" r="36"></circle><circle cx="1162" cy="426" r="36"></circle></g>
-        <g fill="#cfd9df"><circle cx="720" cy="426" r="12"></circle><circle cx="806" cy="426" r="12"></circle><circle cx="1162" cy="426" r="12"></circle></g>
-      </g>
-    </svg></div>
+    <div style="{{ s0 }}"><img class="scene" src="assets/hero-entrada-1920.webp" srcset="assets/hero-entrada-1200.webp 1200w, assets/hero-entrada-1920.webp 1920w" sizes="(max-aspect-ratio: 16/9) 178vh, 100vw" width="1920" height="1080" alt="" fetchpriority="high" decoding="async" style="object-position: 63% 60%"></div>
+    <div style="{{ s1 }}"><img class="scene" src="assets/hero-fds-1920.webp" srcset="assets/hero-fds-1200.webp 1200w, assets/hero-fds-1920.webp 1920w" sizes="(max-aspect-ratio: 16/9) 178vh, 100vw" width="1920" height="1080" alt="" fetchpriority="low" decoding="async" style="object-position: 68% 60%"></div>
+    <div style="{{ s2 }}"><img class="scene" src="assets/hero-estoque-1920.webp" srcset="assets/hero-estoque-1200.webp 1200w, assets/hero-estoque-1920.webp 1920w" sizes="(max-aspect-ratio: 16/9) 178vh, 100vw" width="1920" height="1080" alt="" fetchpriority="low" decoding="async" style="object-position: 74% 75%"></div>
+    <div style="{{ s3 }}"><img class="scene" src="assets/hero-exposicao-1920.webp" srcset="assets/hero-exposicao-1200.webp 1200w, assets/hero-exposicao-1920.webp 1920w" sizes="(max-aspect-ratio: 16/9) 178vh, 100vw" width="1920" height="1080" alt="" fetchpriority="low" decoding="async" style="object-position: 60% 30%"></div>
+    <div style="{{ s4 }}"><img class="scene" src="assets/hero-destino-1920.webp" srcset="assets/hero-destino-1200.webp 1200w, assets/hero-destino-1920.webp 1920w" sizes="(max-aspect-ratio: 16/9) 178vh, 100vw" width="1920" height="1080" alt="" fetchpriority="low" decoding="async" style="object-position: 66% 60%"></div>
     <div class="scrim" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(3,28,43,0.94) 0%, rgba(3,28,43,0.8) 38%, rgba(3,28,43,0.12) 68%, rgba(3,28,43,0.12) 100%)"></div>
     <div style="position: absolute; left: 0; right: 0; bottom: 0; height: 46%; background: linear-gradient(0deg, #031c2b 22%, rgba(3,28,43,0) 100%)"></div>
   </div>
