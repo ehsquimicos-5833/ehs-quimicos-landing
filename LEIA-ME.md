@@ -20,3 +20,21 @@ A função só aceita pedidos de `ehsquimicos.com.br` e `www.ehsquimicos.com.br`
 
 - Revisão jurídica de `privacidade.html` e `termos.html`.
 - Apagar da tabela os pedidos que passarem do prazo definido na política.
+
+## SEO: o que manter
+
+- Página nova: incluir em `sitemap.xml` e, se for importante, em `llms.txt`. Copiar o bloco do `<head>` de outra página e trocar título, descrição, canonical e `og:url`.
+- Mudou o conteúdo de uma página: atualizar o `<lastmod>` dela no `sitemap.xml`.
+- Mudou uma pergunta frequente: mudar também no bloco `FAQPage` do `<head>`.
+- Mudou um texto inicial no script do `index.html` (etapa Entrada, módulos, simulador): mudar também no HTML.
+
+## Google Search Console
+
+1. Abrir https://search.google.com/search-console e entrar com a conta Google da empresa.
+2. Adicionar propriedade do tipo **Domínio**: `ehsquimicos.com.br`.
+3. Copiar o texto `google-site-verification=...`.
+4. Na Vercel, equipe ehsquimicos-gmailcom's Team, em Domains > ehsquimicos.com.br > Add record: Name vazio, Type `TXT`, Value com o texto copiado. Não mexer nos registros que já existem.
+5. Voltar ao Search Console e clicar em Verificar. Se falhar, esperar alguns minutos e tentar de novo.
+6. Em Sitemaps, enviar `https://www.ehsquimicos.com.br/sitemap.xml`.
+7. Em Inspeção de URL, colar `https://www.ehsquimicos.com.br/` e pedir indexação.
+8. Depois de alguns dias, ver em Páginas se há endereços do site antigo com erro 404 e criar o redirecionamento em `vercel.json`.

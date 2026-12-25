@@ -1,0 +1,40 @@
+# EHS Químicos
+
+> Software web brasileiro de gestão de produtos químicos para empresas. Acompanha o produto da entrada à destinação: aprovação, leitura da FDS por IA, licenças, resíduos, grupos expostos e indicativos de NR-15 e NR-16.
+
+Mantido por SF Sistemas e Consultoria em SST Ltda (nome fantasia EHS Sistemas e Consultoria), CNPJ 49.548.306/0001-76, Piracicaba, São Paulo.
+
+## Módulos
+
+- Produtos: inventário com FDS, classe de risco e local. Aponta produtos incompatíveis no mesmo local.
+- Licenças: vencimento, protocolo e obrigações periódicas, com avisos por e-mail 60, 30 e 7 dias antes e no dia do vencimento.
+- Resíduos: envios com MTR, CDF e autorizações.
+- GHE: matriz de exposição montada a partir da seção 3 das FDS, base para o inventário do PGR.
+- Riscos: indicativos de NR-15 e NR-16, com exportação em planilha e PDF.
+- Planos de ação: da origem à verificação de eficácia.
+
+## O que é importante saber
+
+- A IA lê as 16 seções da FDS (ABNT NBR 14725), com até 50 arquivos por vez e até 20 MB cada. Nada é salvo sem revisão de uma pessoa.
+- A leitura por IA usa a chave da própria empresa (Azure, Google Gemini, OpenAI ou Anthropic Claude). O provedor cobra o uso.
+- O sistema gera um indicativo e não substitui laudo. A caracterização de insalubridade e periculosidade cabe a engenheiro de segurança ou médico do trabalho (CLT, art. 195).
+- Valor sob consulta.
+
+## Páginas
+
+- [Início](https://www.ehsquimicos.com.br/): apresentação do sistema, módulos, planos, perguntas frequentes e contato
+- [Módulos](https://www.ehsquimicos.com.br/#modulos): o que cada módulo faz
+- [Como funciona a leitura de FDS](https://www.ehsquimicos.com.br/#fds): importação de PDF com revisão
+- [Planos](https://www.ehsquimicos.com.br/#planos): o que está incluído e a chave de IA
+- [Agendar demonstração](https://www.ehsquimicos.com.br/#contato): formulário e contatos
+
+## Contato
+
+- E-mail: contato@ehsquimicos.com.br
+- WhatsApp: +55 19 99763-2838
+- Telefone: +55 19 3434-3220
+
+## Opcional
+
+- [Política de Privacidade](https://www.ehsquimicos.com.br/privacidade)
+- [Termos de Uso](https://www.ehsquimicos.com.br/termos)
