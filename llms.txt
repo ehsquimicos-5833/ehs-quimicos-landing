@@ -6,7 +6,7 @@ Mantido por SF Sistemas e Consultoria em SST Ltda (nome fantasia EHS Sistemas e 
 
 ## Módulos
 
-- Produtos: inventário com FDS, classe de risco e local. Aponta produtos incompatíveis no mesmo local.
+- Produtos: inventário com FDS, classe de risco e local. Mostra as incompatibilidades informadas para cada produto.
 - Licenças: vencimento, protocolo e obrigações periódicas, com avisos por e-mail 60, 30 e 7 dias antes e no dia do vencimento.
 - Resíduos: envios com MTR, CDF e autorizações.
 - GHE: matriz de exposição montada a partir da seção 3 das FDS, base para o inventário do PGR.
