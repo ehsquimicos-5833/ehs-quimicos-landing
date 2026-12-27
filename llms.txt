@@ -25,6 +25,10 @@ Mantido por SF Sistemas e Consultoria em SST Ltda (nome fantasia EHS Sistemas e 
 - [Início](https://www.ehsquimicos.com.br/): apresentação do sistema, módulos, planos, perguntas frequentes e contato
 - [Módulos](https://www.ehsquimicos.com.br/#modulos): o que cada módulo faz
 - [Como funciona a leitura de FDS](https://www.ehsquimicos.com.br/#fds): importação de PDF com revisão
+- [Controle de FDS com IA](https://www.ehsquimicos.com.br/controle-de-fds): Envie o PDF da FDS e a IA preenche as 16 seções para você revisar. Confira o CAS, veja fichas incompletas e dê acesso à equipe por QR Code.
+- [Licenças e produtos controlados](https://www.ehsquimicos.com.br/licencas-produtos-quimicos): Acompanhe licenças da Polícia Federal, Exército, Polícia Civil e órgão ambiental: prazo de protocolo, renovação, condicionantes e avisos por e-mail.
+- [NR-15 e NR-16](https://www.ehsquimicos.com.br/nr-15-nr-16): Cruze a composição das FDS com a NR-15 e some os inflamáveis de cada local para a NR-16. Indicativo em planilha e PDF para apoiar o laudo.
+- [Resíduos, MTR e CDF](https://www.ehsquimicos.com.br/residuos-mtr-cdf): Registre cada envio de resíduo com MTR, cobre o CDF que falta e acompanhe a validade do CADRI e das licenças de transportadores e destinadores.
 - [Planos](https://www.ehsquimicos.com.br/#planos): o que está incluído e a chave de IA
 - [Agendar demonstração](https://www.ehsquimicos.com.br/#contato): formulário e contatos
 
