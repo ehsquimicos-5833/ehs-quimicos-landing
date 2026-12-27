@@ -372,20 +372,16 @@ picture{display:contents}
 <section aria-labelledby="nr16" class="sec" style="background: #031c2b; color: #ffffff">
   <div style="max-width: 1200px; margin: 0 auto; box-sizing: border-box; width: 100%; display: flex; flex-wrap: wrap; align-items: center; gap: 56px 72px">
     <div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
-      <h2 id="nr16" style="margin: 0; font-size: clamp(32px, 4.2vw, 54px); line-height: 1.06; font-weight: 500; letter-spacing: -0.04em; text-wrap: balance">A NR-16 calculada a cada tambor que chega.</h2>
-      <p style="margin: 0; font-size: 18px; line-height: 1.55; text-wrap: pretty; color: #d3e4ee">O sistema soma os inflamáveis de cada local e avisa quando passa da referência. Mova o controle e veja.</p>
-      <p style="margin: 0; font-size: 14px; line-height: 1.5; color: #a9c0cd">Indicativo para apoiar o laudo. A caracterização é feita por engenheiro de segurança ou médico do trabalho (CLT, art. 195).</p>
+      <h2 id="nr16" style="margin: 0; font-size: clamp(32px, 4.2vw, 54px); line-height: 1.06; font-weight: 500; letter-spacing: -0.04em; text-wrap: balance">Na NR-16, litros não contam a história toda.</h2>
+      <p style="margin: 0; font-size: 18px; line-height: 1.55; text-wrap: pretty; color: #d3e4ee">No armazenamento, a norma olha o local e a embalagem, não só o volume. Mude as opções e veja.</p>
+      <p style="margin: 0; font-size: 18px; line-height: 1.55; text-wrap: pretty; color: #d3e4ee">O EHS Químicos soma os inflamáveis de cada local e mostra quais grupos entram ali.</p>
+      <p style="margin: 0; font-size: 14px; line-height: 1.5; color: #a9c0cd">Simulação simplificada, para líquidos inflamáveis em vasilhames. A caracterização é feita por engenheiro de segurança ou médico do trabalho (CLT, art. 195).</p>
     </div>
     <div style="flex: 1 1 480px; min-width: 0; box-sizing: border-box; background: #ffffff; color: #191919; border-radius: 22px; padding: clamp(22px, 3vw, 36px); display: flex; flex-direction: column; gap: 22px">
-      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px"><strong style="font-size: 17px">Almoxarifado, recinto fechado</strong><span role="status" data-b-style="g.pill" style="display: inline-block; white-space: nowrap; font-size: 13px; font-weight: 600; padding: 4px 11px; border-radius: 999px; background: #fbe9e9; color: #8f2626"><!--=g.status-->Acima da referência<!--/--></span></div>
-      <p style="margin: 0; font-size: clamp(52px, 7vw, 84px); line-height: 1; font-weight: 500; letter-spacing: -0.05em; font-variant-numeric: tabular-nums"><!--=g.liters-->640<!--/--> <span style="font-size: 0.4em; letter-spacing: -0.02em; color: #46525a">litros</span></p>
-      <div style="position: relative; padding-bottom: 30px" aria-hidden="true">
-        <div style="height: 22px; border-radius: 6px; background: #e4e9ec; overflow: hidden"><div data-b-style="g.bar" style="height: 100%; width: 80%; background: #c43c3c"></div></div>
-        <div style="position: absolute; left: 25%; top: -6px; width: 3px; height: 34px; background: #191919"></div>
-        <span style="position: absolute; left: 25%; top: 34px; font-size: 13px; font-weight: 600; margin-left: -2px">Referência: 200 L</span>
-      </div>
-      <div style="display: flex; flex-direction: column; gap: 10px"><label for="litros" style="font-size: 14px; font-weight: 600">Líquidos inflamáveis no local</label><input id="litros" type="range" min="0" max="800" step="20" data-b-value="g.liters" value="640" data-on-input="setLiters" data-on-change="setLiters" style="width: 100%; height: 28px; margin: 0; accent-color: #0379b6; cursor: pointer"></div>
-      <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #46525a; min-height: 46px"><!--=g.text-->Pelo Anexo 2 da NR-16, a área de risco passa a ser toda a área interna do recinto.<!--/--></p>
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px"><strong style="font-size: 17px">Pintura, 138 litros</strong><span role="status" data-b-style="g.pill" style="display: inline-block; white-space: nowrap; font-size: 13px; font-weight: 600; padding: 4px 11px; border-radius: 999px; background: #fbe9e9; color: #8f2626"><!--=g.status-->Área de risco<!--/--></span></div>
+      <div role="group" aria-labelledby="sim-local" style="display: flex; flex-direction: column; gap: 10px"><span id="sim-local" style="font-size: 14px; font-weight: 600">Local</span><div style="display: flex; flex-wrap: wrap; gap: 8px"><button type="button" data-on-click="g.l0.pick" data-b-aria-pressed="g.l0.on" aria-pressed="true" data-b-style="g.l0.style" style="min-height: 44px; box-sizing: border-box; font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; border-radius: 999px; padding: 9px 18px; border: 1px solid #0379b6; background: #0379b6; color: #ffffff">Recinto fechado</button><button type="button" data-on-click="g.l1.pick" data-b-aria-pressed="g.l1.on" aria-pressed="false" data-b-style="g.l1.style" style="min-height: 44px; box-sizing: border-box; font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; border-radius: 999px; padding: 9px 18px; border: 1px solid #8a99a3; background: #ffffff; color: #191919">Local aberto</button></div></div>
+      <div role="group" aria-labelledby="sim-emb" style="display: flex; flex-direction: column; gap: 10px"><span id="sim-emb" style="font-size: 14px; font-weight: 600">Recipiente</span><div style="display: flex; flex-wrap: wrap; gap: 8px"><button type="button" data-on-click="g.e0.pick" data-b-aria-pressed="g.e0.on" aria-pressed="true" data-b-style="g.e0.style" style="min-height: 44px; box-sizing: border-box; font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; border-radius: 999px; padding: 9px 18px; border: 1px solid #0379b6; background: #0379b6; color: #ffffff">Tambor aberto</button><button type="button" data-on-click="g.e1.pick" data-b-aria-pressed="g.e1.on" aria-pressed="false" data-b-style="g.e1.style" style="min-height: 44px; box-sizing: border-box; font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; border-radius: 999px; padding: 9px 18px; border: 1px solid #8a99a3; background: #ffffff; color: #191919">Embalagem certificada</button><button type="button" data-on-click="g.e2.pick" data-b-aria-pressed="g.e2.on" aria-pressed="false" data-b-style="g.e2.style" style="min-height: 44px; box-sizing: border-box; font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; border-radius: 999px; padding: 9px 18px; border: 1px solid #8a99a3; background: #ffffff; color: #191919">Até 5 litros, lacrado</button></div></div>
+      <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #46525a; min-height: 72px"><!--=g.text-->Toda a área interna do recinto é área de risco (Anexo II, item 3, “s”).<!--/--></p>
     </div>
   </div>
 </section>
@@ -507,7 +503,7 @@ class Component extends DCLogic {
   constructor(props) {
     super(props);
     this.mq = window.matchMedia('(prefers-reduced-motion: reduce)');
-    this.state = { mod: 0, liters: 640, menuOpen: false, formMsg: '', stage: 0, run: false, playing: !this.mq.matches };
+    this.state = { mod: 0, lo: 0, em: 0, menuOpen: false, formMsg: '', stage: 0, run: false, playing: !this.mq.matches };
   }
   secs() { return Number(this.props.segundos ?? 6); }
   componentDidMount() {
@@ -575,22 +571,26 @@ class Component extends DCLogic {
       { name: 'Licenças', desc: 'Vencimento, protocolo e obrigações periódicas', cols: ['Licença', 'Órgão', 'Prazo', 'Situação'], note: 'Avisos por e-mail 60, 30 e 7 dias antes e no dia do vencimento.', rows: [r('AVCB', 'Bombeiros', 'há 15 dias', 'Vencida', 'red'), r('CLF', 'Polícia Federal', 'em 12 dias', 'A vencer', 'orange'), r('Alvará', 'Polícia Civil', 'em 77 dias', 'A vencer', 'orange'), r('Licença de Operação', 'Órgão ambiental', 'protocolada', 'Em renovação', 'gray')] },
       { name: 'Resíduos', desc: 'Envios com MTR, CDF e autorizações', cols: ['Resíduo', 'Classe (NBR 10004)', 'Autorização', 'Último envio'], note: 'Mostra há quantos dias cada envio está sem o Certificado de Destinação Final.', rows: [r('Solvente usado', 'I, perigoso', 'CADRI a vencer', 'Aguardando CDF', 'orange'), r('Lâmpadas fluorescentes', 'I, perigoso', 'CADRI vencido', 'Sem CDF há 74 dias', 'red'), r('Óleo lubrificante usado', 'I, perigoso', 'CADRI válido', 'CDF anexado', 'green'), r('Sucata metálica', 'II B, inerte', 'Não exige', 'CDF anexado', 'green')] },
       { name: 'GHE', desc: 'Quem está exposto a qual agente', cols: ['Grupo', 'Setor', 'Agentes na NR-15', 'Alerta'], note: 'A matriz de exposição é montada a partir da seção 3 das FDS e serve de base ao inventário do PGR.', rows: [r('Envase de líquidos', 'Produção', '3 no Anexo 11', '1 cancerígeno', 'red'), r('Preparo de soluções', 'Produção', '2 no 11, 1 no 13', 'Sem alerta', 'green'), r('Controle de qualidade', 'Laboratório', '4 no Anexo 11', '1 cancerígeno', 'red'), r('Limpeza', 'Geral', 'A definir', 'Sem produto', 'gray')] },
-      { name: 'Riscos', desc: 'Indicativos de NR-15 e NR-16', cols: ['Local', 'Inflamáveis', 'Da referência', 'Situação'], note: 'Exporta a planilha e o indicativo em PDF para apoiar o laudo.', rows: [r('Almoxarifado', '640 L', '320%', 'Acima', 'red'), r('Central de gases', '98 kg', '73%', 'Perto', 'orange'), r('Oficina mecânica', '60 L', '30%', 'Abaixo', 'green'), r('Laboratório', '12 L', '6%', 'Abaixo', 'green')] },
+      { name: 'Riscos', desc: 'Indicativos de NR-15 e NR-16', cols: ['Local', 'Inflamáveis', 'Quem entra', 'Situação'], note: 'Exporta a planilha e o indicativo em PDF para apoiar o laudo.', rows: [r('Almoxarifado', '640 L', '2 grupos', 'Analisar', 'orange'), r('Central de gases', '98 kg', '1 grupo', 'Analisar', 'orange'), r('Oficina mecânica', '60 L', '1 grupo', 'Analisar', 'orange'), r('Laboratório', '12 L', '1 grupo', 'Analisar', 'orange')] },
       { name: 'Planos de ação', desc: 'Da origem à verificação de eficácia', cols: ['Plano', 'Origem', 'Etapas', 'Situação'], note: 'Você pode agendar a verificação para confirmar se a ação funcionou.', rows: [r('Renovar CADRI do solvente', 'Atendimento legal', '2 de 4', 'Em andamento', 'gray'), r('Instalar bacia de contenção', 'Melhoria', '1 de 3', 'Atrasado', 'red'), r('Trocar mangueira do tanque', 'Correção', '3 de 3', 'Verificar eficácia', 'orange'), r('Treinar uso do lava-olhos', 'Prevenção', '1 de 2', 'Em andamento', 'gray')] }
     ];
-    const mi = this.state.mod, L = this.state.liters;
+    const mi = this.state.mod, lo = this.state.lo, em = this.state.em;
     const mods = M.map((m, i) => ({ ...m, on: i === mi, pick: () => this.setState({ mod: i }), style: 'width: 100%; min-height: 48px; box-sizing: border-box; text-align: left; font: inherit; color: #191919; cursor: pointer; border-radius: 14px; padding: 14px 18px; display: flex; flex-direction: column; gap: 3px; border: 1px solid ' + (i === mi ? '#0379b6; background: #ffffff' : 'transparent; background: transparent') }));
-    const lv = L > 200 ? 'red' : L >= 140 ? 'orange' : 'green';
-    const g = { liters: L, pill: pill(lv), status: { red: 'Acima da referência', orange: 'Perto da referência', green: 'Abaixo da referência' }[lv],
-      bar: 'height: 100%; width: ' + (L / 8) + '%; background: ' + ({ red: '#c43c3c', orange: '#d98a1c', green: '#0379b6' })[lv],
-      text: { red: 'Pelo Anexo 2 da NR-16, a área de risco passa a ser toda a área interna do recinto.', orange: 'Ainda abaixo, mas com 70% ou mais da referência. O sistema já sinaliza.', green: 'Quantidade abaixo da referência para armazenamento em recinto fechado.' }[lv] };
+    // NR-16, Anexo II: item 3 "r" e "s" (área de risco), 4.1 e 4.2 (exclusões)
+    const opt = (key, i) => { const on = this.state[key] === i; return { on, pick: () => this.setState({ [key]: i }), style: 'min-height: 44px; box-sizing: border-box; font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; border-radius: 999px; padding: 9px 18px; border: 1px solid ' + (on ? '#0379b6; background: #0379b6; color: #ffffff' : '#8a99a3; background: #ffffff; color: #191919') }; };
+    const g = { l0: opt('lo', 0), l1: opt('lo', 1), e0: opt('em', 0), e1: opt('em', 1), e2: opt('em', 2),
+      pill: pill(em ? 'orange' : 'red'), status: em ? 'Pode ser excluída' : 'Área de risco',
+      text: em === 1 ? 'Só com embalagem certificada e dentro dos limites do Quadro I (Anexo II, item 4.1). O profissional confirma.'
+        : em === 2 ? 'Só com o recipiente lacrado na fabricação e as demais normas cumpridas (Anexo II, item 4.2). O profissional confirma.'
+        : lo ? 'A área de risco é uma faixa de 3 metros em torno dos pontos externos (Anexo II, item 3, “r”).'
+        : 'Toda a área interna do recinto é área de risco (Anexo II, item 3, “s”).' };
     const w = (run ? stage + 1 : stage) * 20;
     return {
       s0: scene(0), s1: scene(1), s2: scene(2), s3: scene(3), s4: scene(4),
       steps, cur: { ...data[stage], n: stage + 1 },
       cardStyle: 'display: flex; flex-direction: column; gap: 10px; animation: ' + (stage % 2 ? 'inB' : 'inA') + ' .45s ease both',
       fillStyle: 'height: 100%; border-radius: 3px; background: #0399e5; width: ' + w + '%; transition: ' + (run ? 'width ' + (this.secs() - 0.06) + 's linear' : 'none'),
-      mods, mod: M[mi], g, setLiters: (e) => this.setState({ liters: Number(e.target.value) }),
+      mods, mod: M[mi], g,
       menuOpen: this.state.menuOpen, toggleMenu: () => this.setState({ menuOpen: !this.state.menuOpen }), closeMenu: () => this.setState({ menuOpen: false }),
       formMsg: this.state.formMsg, submit: (e) => this.send(e),
       playing, paused: !playing,
